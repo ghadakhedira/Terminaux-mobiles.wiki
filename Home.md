@@ -76,3 +76,4 @@ bien en ajouter d'autres
 ### Interface 3:
 Dans le cas d'ajout d'un nouveau produit, l'utilisateur va entrer le nom du produit
 et prendre en photo la date d'expiration 
+[Architecture Logicielle](https://github.com/ghadakhedira/Terminaux-mobiles/wiki/Architecture-Logicielle)
