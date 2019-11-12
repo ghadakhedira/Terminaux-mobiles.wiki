@@ -9,7 +9,7 @@ Equipe de travail:
 * Rihab Zaafouri
 
 ### Introduction
-ce projet est réalisé dans le cadre d'un apprentissage academique du module des terminaux mobiles de la majeur IAM. Il vise à integrer le concept de l'embarqué avec les applications mobiles à travers la communication entre les capteurs , les differents composants embarqués ainsi que les services web integrés.
+ce projet est réalisé dans le cadre d'un apprentissage académique du module des terminaux mobiles de la majeur IAM. Il vise à intégrer le concept de l'embarqué avec les applications mobiles à travers la communication entre les capteurs , les différents composants embarqués ainsi que les services web intégrés.
 
 ### Contexte de réalisation
 Les nouvelles technologies sont devenues primordiales dans notre vie quotidienne, alors pour nous permettre de garder une vie saine et de préparer des repas équilibrés en quelques minutes nous avons décidé de créer une application mobile intitulée "Frigolthy" (Frigo-healthy). 
@@ -28,12 +28,12 @@ Dans cette partie , on va developper une application mobile avec Kotlin , un lan
 
 Cette technologie offre plein d'avantages , nous allons les décrire selon les aspects suivant:
 
-* UX: Il offre de très bonne performance , de sorte qu'il est un code natif , il nous assure la portabilité du code et la variété de la faisabilité tout en gardant des meilleurs fonctionnalités 
+* UX: Il offre de très bonne performance , de sorte qu'il y est un code natif , il nous assure la portabilité du code et la variété de la faisabilité tout en gardant des meilleurs fonctionnalités 
 * Développement: Notre outils de développement sera Android Studio , IntelliJ ou même Visual Code , et ce  afin de garantir une compilation plus rapide grâce à la possibilité de recharge automatique lors du changement du code et de façon instantanée . 
 * Design: Intégration de plein d'outils d'animation et faire recourt aux composants matériels déjà existants
 * Maintenance: Débogage de l'application en cas de besoin. Maintenabilité de l'application de sorte qu'elle est supporté par un langage développé par Google. Anciennes versions sont supportés
 
-## Data Hosting / server
+## Data Hosting / serveur
 Dans cette partie , on va utiliser l'outils AlwaysData: un serveur en ligne gratuit qui permet de créer des API pour accéder aux différents Data . Possibilité de développer avec le langage de votre choix.
 Nous pouvons déjà établir que son utilisation se couplera très bien avec Kotlin, car tous les deux développés pour s'adapter avec différent environnent. Ses autres avantages sont :
 * Des bibliothèques clients efficaces.
