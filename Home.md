@@ -24,7 +24,7 @@ Cette application nous proposera des recettes avec un coût minimal, avec des pr
 # Choix Technologique 
 
 ## Développement Mobile
-Dans cette partie , on va developper une application mobile avec Kotlin , un langage crée par Google facilitant le développement mobile avec Android. Ce dernier est  plus riche comparant avec Java , flexible et concis.c'est un langage de programmation orienté objet et fonctionnel , avec un typage statique qui permet de compiler pour la machine virtuelle Java et JavaScript . 
+Dans cette partie , on va developper une application mobile avec Java , un langage crée par Google facilitant le développement mobile avec Android. Ce dernier est  plus riche comparant avec Java , flexible et concis.c'est un langage de programmation orienté objet et fonctionnel , avec un typage statique qui permet de compiler pour la machine virtuelle Java et JavaScript . 
 
 Cette technologie offre plein d'avantages , nous allons les décrire selon les aspects suivant:
 
@@ -35,14 +35,14 @@ Cette technologie offre plein d'avantages , nous allons les décrire selon les a
 
 ## Data Hosting / serveur
 Dans cette partie , on va utiliser l'outils AlwaysData: un serveur en ligne gratuit qui permet de créer des API pour accéder aux différents Data . Possibilité de développer avec le langage de votre choix.
-Nous pouvons déjà établir que son utilisation se couplera très bien avec Kotlin, car tous les deux développés pour s'adapter avec différent environnent. Ses autres avantages sont :
+Nous pouvons déjà établir que son utilisation se couplera très bien avec Java, car tous les deux développés pour s'adapter avec différent environnent. Ses autres avantages sont :
 * Des bibliothèques clients efficaces.
 * Support complet.
 * Un ensemble de règles de sécurité compréhensif.
 always data prévoit une utilisation gratuite, permettant largement de développer l'application sans payer. 
 
 ## Backend 
-Afin de pouvoir traiter les données facilement , nous pourrons utiliser Kotlin qui permet de créer une harmonie robuste avec les données qu'on tente de récupérer .
+Afin de pouvoir traiter les données facilement , nous pourrons utiliser Java qui permet de créer une harmonie robuste avec les données qu'on tente de récupérer .
 
 # Planning/Conduite du projet
 
@@ -62,7 +62,7 @@ Dans ce sprint , nous souhaitons améliorer notre application et la porter vers 
 ### Environnement de développement
 * Android Studio
 ### Langage de programmation
-* Kotlin
+* Java
 
 # Les esquisses de notre GUI/Web App
 ### Interface 1: "Accueil"
