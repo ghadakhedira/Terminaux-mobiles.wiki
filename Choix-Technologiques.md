@@ -28,8 +28,10 @@
 
 # Data Hosting / serveur
 
-### Dans cette partie , on va utiliser l'outils AlwaysData: un serveur en ligne gratuit qui permet de créer des API pour  accéder aux différents Data . Possibilité de développer avec le langage de votre choix.
-Nous pouvons déjà établir que son utilisation se couplera très bien avec Java, car tous les deux développés pour s'adapter ### avec différent environnent. Ses autres avantages sont :
+### Dans cette partie , on va utiliser l'outils AlwaysData: un serveur en ligne gratuit qui permet de créer des API pour  ### accéder aux différents Data . Possibilité de développer avec le langage de votre choix.
+### Nous pouvons déjà établir que son utilisation se couplera très bien avec Java, car tous les deux développés pour 
+### s'adapter avec différent environnent. 
+### Ses autres avantages sont :
 ### * Des bibliothèques clients efficaces.
 ### * Support complet.
 ### * Un ensemble de règles de sécurité compréhensif.
