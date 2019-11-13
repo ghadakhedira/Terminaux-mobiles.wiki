@@ -6,7 +6,7 @@ Dans cette partie , on va mettre en place l'environnement technologique et défi
 premièrement , on souhaite mettre en place une application basique où l'utilisateur peut entrer les coordonnées relatifs au produit acheté : saisir le nom du produit et prendre avec l'appareil photo du téléphone l'image de la date de fabrication et d'expiration du produit en question pour ensuite notifier l'utilisateur s'il y a un produit qui va bientôt s'expirer .
 ## Sprint 2
 ce sprint consiste à améliorer l'application et la saisie des différentes dates soient manuscrites ou mal-imprimés ou bien aussi mal-photographié . Après le fait de lire l'information prise en photo , les données seront stockés dans notre serveur et par la suite traités .
- On va aussi analyser les données a travers le machine learning , permettre à l'algorithme de reconnaissance de caractère de mieux capter les différentes formes des lettres et des chiffres . Ainsi que effectuer différents tests aléatoires pour entraîner l'algorithme à lire les différentes formes compliqués ou illisibles .
+ On va aussi analyser les données a travers le machine learning , permettre la reconnaissance de caractères et les différentes formes des lettres et des chiffres . Ainsi que effectuer différents tests aléatoires pour entraîner l'algorithme à lire les différentes formes compliqués ou illisibles .
 
 ## Sprint 3
 Dans ce sprint , nous souhaitons améliorer notre application et la porter vers de nouveau horizons à travers le concepts de machine learning qui va cumuler les données et en créer une base interne afin d'y stocker les différentes formes possibles ,pour accélérer l’opération de reconnaissance et de lecture de l'image prise par l'utilisateur .
