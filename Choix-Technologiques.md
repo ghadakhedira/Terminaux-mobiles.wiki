@@ -24,3 +24,14 @@
 
 ### Maintenant, dans une situation comme celle-ci, si les développeurs commencent à apprendre Computer Vision à partir de rien, puis implémentent les tâches requises, ils risquent davantage de ne pas respecter l'échéance. Au lieu de cela, s'il  utilise des modèles de vision informatique pré-formés et apprend les concepts sous-jacents au fur et à mesure qu'ils avancent dans le développement, ce serait plus pratique. C’est précisément l’une de ces situations où l’API Vision est très utile. L'API fournit de nombreux modèles pré-formés à la pointe de la technologie pour répondre à de nombreux cas d'utilisation métier réels.
 ![Google Vision Position](https://d2slcw3kip6qmk.cloudfront.net/marketing/techblog/managed-computer-vision-services/service-constraints-comparison-table-v2.png)
+
+
+# Data Hosting / serveur
+
+### Dans cette partie , on va utiliser l'outils AlwaysData: un serveur en ligne gratuit qui permet de créer des API pour accéder aux différents Data . Possibilité de développer avec le langage de votre choix.
+Nous pouvons déjà établir que son utilisation se couplera très bien avec Java, car tous les deux développés pour s'adapter avec différent environnent. Ses autres avantages sont :
+* Des bibliothèques clients efficaces.
+* Support complet.
+* Un ensemble de règles de sécurité compréhensif.
+always data prévoit une utilisation gratuite, permettant largement de développer l'application sans payer. 
+
