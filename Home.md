@@ -21,12 +21,6 @@ Cette application nous proposera des recettes avec un coût minimal, avec des pr
 *  Notre application vous proposera des recettes faciles et des repas healthy rapides en fonction des ingrédients disponibles dans votre frigo.
 * Dans le cas d'absence d'un ingrédient nécessaire pour la préparation d'une recette choisie, Frigolthy vous proposera aussi le magasin le plus proche de votre emplacement par le biais du GPS.
 
-# Choix Technologique 
-
-
-
-## Backend 
-Afin de pouvoir traiter les données facilement , nous pourrons utiliser Java qui permet de créer une harmonie robuste avec les données qu'on tente de récupérer .
 
 
 
