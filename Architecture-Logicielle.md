@@ -1,2 +1,1 @@
-# Architecture Logicielle
-![architecture](arch.png)
+![architecture](https://github.com/ghadakhedira/Terminaux-mobiles/blob/master/arch.png)
