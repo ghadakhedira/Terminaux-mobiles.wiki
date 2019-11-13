@@ -17,8 +17,8 @@
 ### Google a encapsulé ses modèles d'apprentissage automatique dans une API pour permettre aux développeurs d'utiliser leur technologie Vision. L'API Vision peut rapidement classer les images en milliers de catégories et leur attribuer des étiquettes judicieuses. Il peut même détecter des objets individuels, des visages et des morceaux de texte dans une image.
 
 ### À un très haut niveau, l'API Vision de Google vous permet de faire deux choses:
-1. Utilisez l'API directement à partir de votre code pour effectuer une analyse d'image puissante à l'échelle.
-2. Construisez des modèles personnalisés à l'aide de l'API pour permettre plus de flexibilité pour votre cas d'utilisation particulier.
+### 1. Utilisez l'API directement à partir de votre code pour effectuer une analyse d'image puissante à l'échelle.
+### 2. Construisez des modèles personnalisés à l'aide de l'API pour permettre plus de flexibilité pour votre cas d'utilisation particulier.
 
 ### Cette API est particulièrement utile car, à l’heure actuelle, le besoin de praticiens «Full-Stack» augmente très rapidement. Maintenant, considérons un scénario dans lequel un développeur Web Full-Stack (cela signifie essentiellement que le développeur est équipé à la fois des technologies front-end et back-end liées au développement Web) est invité à créer un site Web qui prend des images et détecte son type. . Or, cela nécessiterait certainement une bonne connaissance de Computer Vision (s’ils ne le font pas déjà) car le développeur devra donner des instructions à son code d’arrière-plan de manière à pouvoir détecter avec précision une image donnée. En outre, supposons que la date limite n’est pas très longue.
 
