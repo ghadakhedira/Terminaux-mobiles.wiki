@@ -23,23 +23,7 @@ Cette application nous proposera des recettes avec un coût minimal, avec des pr
 
 # Choix Technologique 
 
-## Développement Mobile
-Dans cette partie , on va developper une application mobile avec Java , un langage crée par Google facilitant le développement mobile avec Android. Ce dernier est  plus riche comparant avec Java , flexible et concis.c'est un langage de programmation orienté objet et fonctionnel , avec un typage statique qui permet de compiler pour la machine virtuelle Java et JavaScript . 
 
-Cette technologie offre plein d'avantages , nous allons les décrire selon les aspects suivant:
-
-* UX: Il offre de très bonne performance , de sorte qu'il y est un code natif , il nous assure la portabilité du code et la variété de la faisabilité tout en gardant des meilleurs fonctionnalités 
-* Développement: Notre outils de développement sera Android Studio , IntelliJ ou même Visual Code , et ce  afin de garantir une compilation plus rapide grâce à la possibilité de recharge automatique lors du changement du code et de façon instantanée . 
-* Design: Intégration de plein d'outils d'animation et faire recourt aux composants matériels déjà existants
-* Maintenance: Débogage de l'application en cas de besoin. Maintenabilité de l'application de sorte qu'elle est supporté par un langage développé par Google. Anciennes versions sont supportés
-
-## Data Hosting / serveur
-Dans cette partie , on va utiliser l'outils AlwaysData: un serveur en ligne gratuit qui permet de créer des API pour accéder aux différents Data . Possibilité de développer avec le langage de votre choix.
-Nous pouvons déjà établir que son utilisation se couplera très bien avec Java, car tous les deux développés pour s'adapter avec différent environnent. Ses autres avantages sont :
-* Des bibliothèques clients efficaces.
-* Support complet.
-* Un ensemble de règles de sécurité compréhensif.
-always data prévoit une utilisation gratuite, permettant largement de développer l'application sans payer. 
 
 ## Backend 
 Afin de pouvoir traiter les données facilement , nous pourrons utiliser Java qui permet de créer une harmonie robuste avec les données qu'on tente de récupérer .
