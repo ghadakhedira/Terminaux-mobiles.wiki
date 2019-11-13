@@ -11,6 +11,9 @@ ce sprint consiste à améliorer l'application et la saisie des différentes dat
 ## Sprint 3
 Dans ce sprint , nous souhaitons améliorer notre application et la porter vers de nouveau horizons à travers le concepts de machine learning qui va cumuler les données et en créer une base interne afin d'y stocker les différentes formes possibles ,pour accélérer l’opération de reconnaissance et de lecture de l'image prise par l'utilisateur .
 
+## Sprint 4
+Dans ce sprint on va finaliser les diagrammes nécessaires, préparer une vidéo explicative de tout le travail réalisé et qui montre le fonctionnement de l'application Android
+
 ### Les capteurs
 * Appareil photo
 ### Environnement de développement
