@@ -1,2 +1,2 @@
 # Architecture Logicielle
-![architecture](file:///C:/Users/LENOVO/Desktop/arch.png)
+![architecture](file://C:/Users/LENOVO/Desktop/arch.png)
