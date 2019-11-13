@@ -8,3 +8,5 @@
 ### 5. JVM (optimisé pour Android): une machine virtuelle facilite la vie d'un développeur / programmeur. Android utilise dalvik, une machine virtuelle optimisée pour répondre aux besoins d’Android.
 ### 6. Frameworks & Classes: en dehors de la bibliothèque principale, Java dispose de nombreux cadres et classes pour des fonctionnalités telles que la mise en réseau, le filetage, les opérations d'E / S. Les programmeurs peuvent ainsi exploiter ces qualités dans leurs applications.
 ### 7. Nature open source de java et android.
+
+![](file:///C:/Users/LENOVO/Desktop/langages-2018.png)
