@@ -37,3 +37,7 @@
 ### * Un ensemble de règles de sécurité compréhensif.
 ### Always data prévoit une utilisation gratuite, permettant largement de développer l'application sans payer. 
 
+# Choix de l'algorithme
+
+### Notre algorithme est un algorithme non supervisé qui sert à faire la segmentation,dans ce cas on a choisi Kmeans qui distribue l'image en un nuage de points et qui les regroupent selon des points centraux
+
